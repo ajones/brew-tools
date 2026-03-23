@@ -1,0 +1,2 @@
+This file exists so the generated meta-formulae and meta-cask have a
+self-contained local source URL inside this tap.
